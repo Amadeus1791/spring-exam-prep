@@ -1,0 +1,14 @@
+package com.example.shop.ch1_4.step4_profiles.ex09_samename;
+
+public class PaymentService {
+
+    private final String kind;
+
+    public PaymentService(String kind) {
+        this.kind = kind;
+    }
+
+    public String kind() {
+        return kind;
+    }
+}

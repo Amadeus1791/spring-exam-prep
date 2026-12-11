@@ -1,0 +1,15 @@
+package com.example.shop.ch1_1.step4_split.ex11_import;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+import com.example.shop.ch1_1.domain.ProductCatalog;
+
+@Configuration
+public class ShopConfig {
+
+    @Bean
+    public ProductCatalog productCatalog() {
+        return new ProductCatalog();
+    }
+}
