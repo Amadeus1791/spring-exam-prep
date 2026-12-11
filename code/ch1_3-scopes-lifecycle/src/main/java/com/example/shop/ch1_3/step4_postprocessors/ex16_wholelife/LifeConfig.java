@@ -1,4 +1,4 @@
-package com.example.shop.ch1_3.step4_postprocessors.ex15_wholelife;
+package com.example.shop.ch1_3.step4_postprocessors.ex16_wholelife;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

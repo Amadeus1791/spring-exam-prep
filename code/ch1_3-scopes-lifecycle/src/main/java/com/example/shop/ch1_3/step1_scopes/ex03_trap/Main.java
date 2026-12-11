@@ -4,7 +4,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 
 /**
  * Chapter 1.3, Step 1: Scopes.
- * Slides: "Think first: a prototype inside a singleton", "Two fixes: ask the container every time".
+ * Slides: "Think first: a prototype inside a singleton", "Overview: three fixes" and the three fix slides.
  */
 public class Main {
 
@@ -23,6 +23,13 @@ public class Main {
         LookupCheckout lookup = context.getBean(LookupCheckout.class);
         lookup.newCart().add("MacBook Air 13");
         System.out.println("LookupCheckout, Ben's cart:   " + lookup.newCart().items());
+
+        ProxyCheckout proxy = context.getBean(ProxyCheckout.class);
+        proxy.newCart().add("MacBook Air 13");
+        System.out.println("ProxyCheckout, Ben's cart:    " + proxy.newCart().items());
+        ProxyCart annasCart = proxy.newCart();
+        annasCart.add("MacBook Air 13");
+        System.out.println("ProxyCheckout, Anna's cart:   " + annasCart.items());
         context.close();
     }
 }

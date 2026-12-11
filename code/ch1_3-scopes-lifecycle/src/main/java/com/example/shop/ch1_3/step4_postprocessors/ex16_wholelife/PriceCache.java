@@ -1,4 +1,4 @@
-package com.example.shop.ch1_3.step4_postprocessors.ex15_wholelife;
+package com.example.shop.ch1_3.step4_postprocessors.ex16_wholelife;
 
 import jakarta.annotation.PostConstruct;
 import jakarta.annotation.PreDestroy;
