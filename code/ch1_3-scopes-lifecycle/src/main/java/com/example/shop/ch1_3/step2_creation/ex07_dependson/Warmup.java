@@ -4,7 +4,7 @@ package com.example.shop.ch1_3.step2_creation.ex07_dependson;
 public class Warmup {
 
     public Warmup() {
-        PriceTable.PRICES.add("cable 9 EUR");
+        PriceTable.PRICES.add("MacBook 1199 EUR");
         System.out.println("  Warmup: prices loaded");
     }
 }

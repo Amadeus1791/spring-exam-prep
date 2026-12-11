@@ -13,7 +13,7 @@ public class Main {
                 new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step1_scopes.ex02_prototype");
 
         Cart annasCart = context.getBean(Cart.class);
-        annasCart.add("Mini HDMI cable");
+        annasCart.add("MacBook Air 13");
         System.out.println("Anna's cart: " + annasCart.items());
 
         Cart bensCart = context.getBean(Cart.class);

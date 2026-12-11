@@ -13,15 +13,15 @@ public class Main {
                 new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step1_scopes.ex03_trap");
 
         CheckoutService checkout = context.getBean(CheckoutService.class);
-        checkout.newCart().add("Mini HDMI cable");
+        checkout.newCart().add("MacBook Air 13");
         System.out.println("CheckoutService, Ben's cart:  " + checkout.newCart().items());
 
         ProviderCheckout provider = context.getBean(ProviderCheckout.class);
-        provider.newCart().add("Mini HDMI cable");
+        provider.newCart().add("MacBook Air 13");
         System.out.println("ProviderCheckout, Ben's cart: " + provider.newCart().items());
 
         LookupCheckout lookup = context.getBean(LookupCheckout.class);
-        lookup.newCart().add("Mini HDMI cable");
+        lookup.newCart().add("MacBook Air 13");
         System.out.println("LookupCheckout, Ben's cart:   " + lookup.newCart().items());
         context.close();
     }

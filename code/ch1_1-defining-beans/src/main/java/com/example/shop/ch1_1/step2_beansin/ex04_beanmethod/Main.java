@@ -14,8 +14,8 @@ public class Main {
         AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(ShopConfig.class);
 
         CartService cartService = context.getBean(CartService.class);
-        cartService.add("USB-C cable 1 m");
-        cartService.add("Mini HDMI cable");
+        cartService.add("MacBook Air 13");
+        cartService.add("LG OLED TV 55");
         System.out.println("Total: " + cartService.total() + " EUR");
 
         Object byName = context.getBean("cartService");

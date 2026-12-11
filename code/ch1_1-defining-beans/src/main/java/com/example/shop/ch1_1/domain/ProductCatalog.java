@@ -5,9 +5,9 @@ import java.util.Map;
 public class ProductCatalog {
 
     private final Map<String, Integer> prices = Map.of(
-            "USB-C cable 1 m", 9,
-            "Mini HDMI cable", 24,
-            "65 W charger", 39);
+            "MacBook Air 13", 1199,
+            "LG OLED TV 55", 1299,
+            "ThinkPad X1 Carbon", 1799);
 
     public int priceOf(String product) {
         return prices.get(product);
