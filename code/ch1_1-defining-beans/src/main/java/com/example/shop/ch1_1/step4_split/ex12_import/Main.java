@@ -1,4 +1,4 @@
-package com.example.shop.ch1_1.step4_split.ex11_import;
+package com.example.shop.ch1_1.step4_split.ex12_import;
 
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
@@ -27,7 +27,7 @@ public class Main {
         System.out.println("@Import: " + imported.getBean(PaymentGateway.class).provider());
         imported.close();
 
-        AnnotationConfigApplicationContext scanned = new AnnotationConfigApplicationContext("com.example.shop.ch1_1.step4_split.ex11_import");
+        AnnotationConfigApplicationContext scanned = new AnnotationConfigApplicationContext("com.example.shop.ch1_1.step4_split.ex12_import");
         System.out.println("Scan: " + scanned.getBean(PaymentGateway.class).provider());
         scanned.close();
     }
