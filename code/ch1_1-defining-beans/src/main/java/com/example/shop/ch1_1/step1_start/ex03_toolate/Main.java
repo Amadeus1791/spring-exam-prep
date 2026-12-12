@@ -11,7 +11,7 @@ import com.example.shop.ch1_1.domain.CartService;
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+        var context = new AnnotationConfigApplicationContext();
         context.register(ShopConfig.class);
         try {
             context.getBean(CartService.class);
@@ -29,7 +29,7 @@ public class Main {
             System.out.println("After close: " + e.getClass().getSimpleName());
         }
 
-        try (AnnotationConfigApplicationContext ctx = new AnnotationConfigApplicationContext(ShopConfig.class)) {
+        try (var ctx = new AnnotationConfigApplicationContext(ShopConfig.class)) {
             System.out.println("try-with-resources: " + ctx.getBean(CartService.class).total() + " EUR");
         }
     }

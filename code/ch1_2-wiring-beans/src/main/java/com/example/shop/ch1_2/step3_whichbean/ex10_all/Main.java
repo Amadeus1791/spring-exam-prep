@@ -9,7 +9,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step3_whichbean.ex10_all");
+        var context = new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step3_whichbean.ex10_all");
         context.getBean(FeeOverview.class).print();
         context.close();
     }

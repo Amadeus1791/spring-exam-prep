@@ -9,8 +9,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context =
-                new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step1_scopes.ex04_reverse");
+        var context = new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step1_scopes.ex04_reverse");
 
         Cart first = context.getBean(Cart.class);
         Cart second = context.getBean(Cart.class);

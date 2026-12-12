@@ -10,7 +10,7 @@ import org.springframework.core.env.Environment;
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(ShopConfig.class);
+        var context = new AnnotationConfigApplicationContext(ShopConfig.class);
         SettingsPage page = context.getBean(SettingsPage.class);
         System.out.println(page.show("shop.name"));
         System.out.println(page.show("shop.fee"));

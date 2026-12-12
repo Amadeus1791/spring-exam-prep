@@ -15,7 +15,7 @@ public class Main {
 
     private static void start(Class<?> config) {
         try {
-            AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(config);
+            var context = new AnnotationConfigApplicationContext(config);
             System.out.println(config.getSimpleName() + ": started");
             context.close();
         } catch (RuntimeException e) {

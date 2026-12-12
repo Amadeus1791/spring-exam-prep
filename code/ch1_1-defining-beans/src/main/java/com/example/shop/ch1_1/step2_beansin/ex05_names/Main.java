@@ -11,7 +11,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(ShopConfig.class);
+        var context = new AnnotationConfigApplicationContext(ShopConfig.class);
 
         System.out.println("till == register: " + (context.getBean("till") == context.getBean("register")));
         System.out.println("Aliases of checkout: " + Arrays.toString(context.getAliases("checkout")));

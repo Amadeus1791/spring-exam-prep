@@ -10,7 +10,7 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("start");
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(CacheConfig.class);
+        var context = new AnnotationConfigApplicationContext(CacheConfig.class);
         System.out.println("close");
         context.close();
     }

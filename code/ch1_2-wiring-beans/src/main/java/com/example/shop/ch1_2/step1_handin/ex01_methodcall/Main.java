@@ -16,7 +16,7 @@ public class Main {
 
     private static void show(Class<?> config) {
         Catalog.reset();
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(config);
+        var context = new AnnotationConfigApplicationContext(config);
         PriceService prices = context.getBean(PriceService.class);
         StockService stock = context.getBean(StockService.class);
         Object configBean = context.getBean(config);

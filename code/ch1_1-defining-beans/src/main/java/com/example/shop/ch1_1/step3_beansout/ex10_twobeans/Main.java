@@ -11,7 +11,7 @@ import com.example.shop.ch1_1.domain.ShippingFee;
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(ShopConfig.class);
+        var context = new AnnotationConfigApplicationContext(ShopConfig.class);
 
         System.out.println("All fees: " + context.getBeansOfType(ShippingFee.class).keySet());
         System.out.println("By name: " + context.getBean("free", ShippingFee.class).feeFor(60));

@@ -10,7 +10,7 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("start");
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+        var context = new AnnotationConfigApplicationContext();
         context.register(PriceService.class, Cart.class, Inspector.class);
         context.refresh();
         PriceService prices = context.getBean(PriceService.class);

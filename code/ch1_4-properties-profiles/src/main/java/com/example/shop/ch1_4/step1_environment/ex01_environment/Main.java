@@ -1,4 +1,4 @@
-package com.example.shop.ch1_4.step1_environment.ex02_environment;
+package com.example.shop.ch1_4.step1_environment.ex01_environment;
 
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 import org.springframework.core.env.ConfigurableEnvironment;
@@ -11,7 +11,7 @@ import org.springframework.core.env.PropertySource;
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(ShopConfig.class);
+        var context = new AnnotationConfigApplicationContext(ShopConfig.class);
         ConfigurableEnvironment env = context.getEnvironment();
         System.out.println(env.getClass().getSimpleName() + ", sources in this order:");
         for (PropertySource<?> source : env.getPropertySources()) {

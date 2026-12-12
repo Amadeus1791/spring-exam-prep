@@ -18,13 +18,13 @@ public class Main {
         a.close();
 
         // B: with a package: scans it, no configuration class needed
-        AnnotationConfigApplicationContext b = new AnnotationConfigApplicationContext(
+        var b = new AnnotationConfigApplicationContext(
                 "com.example.shop.ch1_1.step1_start.ex01_containerways.scan");
         System.out.println("B, package: " + b.getBean(PriceService.class).getClass().getSimpleName());
         b.close();
 
         // C: empty, then register and refresh
-        AnnotationConfigApplicationContext c = new AnnotationConfigApplicationContext();
+        var c = new AnnotationConfigApplicationContext();
         c.register(ShopConfig.class);
         c.refresh();
         System.out.println("C, step by step: " + c.getBean(CartService.class).total() + " EUR");

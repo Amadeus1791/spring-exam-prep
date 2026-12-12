@@ -10,8 +10,7 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("1. start");
-        AnnotationConfigApplicationContext context =
-                new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step3_birthdeath.ex08_callbacks");
+        var context = new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step3_birthdeath.ex08_callbacks");
         System.out.println("2. work");
         System.out.println("3. close");
         context.close();

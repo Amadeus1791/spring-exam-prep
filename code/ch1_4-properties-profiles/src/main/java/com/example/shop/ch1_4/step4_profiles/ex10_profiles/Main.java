@@ -21,7 +21,7 @@ public class Main {
     }
 
     private static void show(String... profiles) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+        var context = new AnnotationConfigApplicationContext();
         context.getEnvironment().setActiveProfiles(profiles);
         context.register(ShopConfig.class);
         context.refresh();

@@ -16,8 +16,7 @@ public class Main {
     private static void start(String sub, String label) {
         System.out.println(label);
         try {
-            AnnotationConfigApplicationContext context =
-                    new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step4_optional.ex13_cycle." + sub);
+            var context = new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step4_optional.ex13_cycle." + sub);
             System.out.println("  started");
             context.close();
         } catch (RuntimeException e) {

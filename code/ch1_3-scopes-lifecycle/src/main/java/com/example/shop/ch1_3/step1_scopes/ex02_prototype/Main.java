@@ -9,8 +9,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context =
-                new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step1_scopes.ex02_prototype");
+        var context = new AnnotationConfigApplicationContext("com.example.shop.ch1_3.step1_scopes.ex02_prototype");
 
         Cart annasCart = context.getBean(Cart.class);
         annasCart.add("MacBook Air 13");

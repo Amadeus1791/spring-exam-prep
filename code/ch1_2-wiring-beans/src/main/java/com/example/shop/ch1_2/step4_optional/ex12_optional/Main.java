@@ -26,7 +26,7 @@ public class Main {
     }
 
     private static String run(Class<? extends Checkout> checkoutClass, boolean withFee) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+        var context = new AnnotationConfigApplicationContext();
         if (withFee) {
             context.registerBean(FlatFee.class);
         }

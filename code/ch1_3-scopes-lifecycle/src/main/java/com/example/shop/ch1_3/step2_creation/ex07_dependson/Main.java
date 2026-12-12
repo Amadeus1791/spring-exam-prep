@@ -17,7 +17,7 @@ public class Main {
     private static void show(Class<?> config) {
         PriceTable.PRICES.clear();
         System.out.println(config.getSimpleName() + ":");
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(config);
+        var context = new AnnotationConfigApplicationContext(config);
         context.close();
     }
 }

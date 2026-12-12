@@ -18,7 +18,7 @@ public class Main {
         show(WithoutRepositories.class);
         show(TakeInPriceList.class);
 
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(OnePackage.class);
+        var context = new AnnotationConfigApplicationContext(OnePackage.class);
         System.out.println("prices? " + context.containsBean("prices"));
         System.out.println("priceService? " + context.containsBean("priceService"));
         context.close();
@@ -26,7 +26,7 @@ public class Main {
 
     // Prints the beans the scan found: without Spring's own beans and without the configuration class.
     private static void show(Class<?> config) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(config);
+        var context = new AnnotationConfigApplicationContext(config);
         List<String> found = new ArrayList<>();
         for (String name : context.getBeanDefinitionNames()) {
             boolean springOwn = name.startsWith("org.springframework");

@@ -10,7 +10,7 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("--- start");
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(LifeConfig.class);
+        var context = new AnnotationConfigApplicationContext(LifeConfig.class);
         System.out.println("--- in use");
         System.out.println("--- close");
         context.close();

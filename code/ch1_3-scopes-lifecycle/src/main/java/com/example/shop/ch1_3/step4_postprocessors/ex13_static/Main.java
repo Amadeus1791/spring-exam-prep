@@ -9,9 +9,9 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext first = new AnnotationConfigApplicationContext(PriceService.class, NonStaticConfig.class);
+        var first = new AnnotationConfigApplicationContext(PriceService.class, NonStaticConfig.class);
         System.out.println("non-static: " + first.getBean(NonStaticConfig.class).describe());
-        AnnotationConfigApplicationContext second = new AnnotationConfigApplicationContext(PriceService.class, StaticConfig.class);
+        var second = new AnnotationConfigApplicationContext(PriceService.class, StaticConfig.class);
         System.out.println("static:     " + second.getBean(StaticConfig.class).describe());
         first.close();
         second.close();

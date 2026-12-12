@@ -12,7 +12,7 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("Plain BeanFactory:");
-        DefaultListableBeanFactory factory = new DefaultListableBeanFactory();
+        var factory = new DefaultListableBeanFactory();
         factory.registerBeanDefinition("fee", new RootBeanDefinition(FlatFee.class));
         factory.registerBeanDefinition("fieldCheckout", new RootBeanDefinition(FieldCheckout.class));
         factory.registerBeanDefinition("constructorCheckout", new RootBeanDefinition(ConstructorCheckout.class));
@@ -25,7 +25,7 @@ public class Main {
         }
 
         System.out.println("ApplicationContext:");
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+        var context = new AnnotationConfigApplicationContext();
         context.registerBean(FlatFee.class);
         context.registerBean(FieldCheckout.class);
         context.registerBean(ConstructorCheckout.class);

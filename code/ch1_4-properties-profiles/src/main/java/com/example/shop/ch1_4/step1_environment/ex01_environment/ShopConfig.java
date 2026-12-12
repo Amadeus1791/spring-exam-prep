@@ -1,4 +1,4 @@
-package com.example.shop.ch1_4.step1_environment.ex02_environment;
+package com.example.shop.ch1_4.step1_environment.ex01_environment;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.PropertySource;

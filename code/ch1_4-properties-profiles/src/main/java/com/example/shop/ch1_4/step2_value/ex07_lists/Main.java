@@ -10,11 +10,11 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("ShopConfig:");
-        AnnotationConfigApplicationContext first = new AnnotationConfigApplicationContext(ShopConfig.class);
+        var first = new AnnotationConfigApplicationContext(ShopConfig.class);
         first.getBean(Brands.class).print();
         first.close();
         System.out.println("ConversionConfig:");
-        AnnotationConfigApplicationContext second = new AnnotationConfigApplicationContext(ConversionConfig.class);
+        var second = new AnnotationConfigApplicationContext(ConversionConfig.class);
         second.getBean(Brands.class).print();
         second.close();
     }

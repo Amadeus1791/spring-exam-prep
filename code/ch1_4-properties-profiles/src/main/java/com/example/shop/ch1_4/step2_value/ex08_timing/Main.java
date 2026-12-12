@@ -9,7 +9,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+        var context = new AnnotationConfigApplicationContext();
         context.register(ShopConfig.class);
         System.out.println("before refresh: " + context.getEnvironment().getProperty("shop.name"));
         context.refresh();

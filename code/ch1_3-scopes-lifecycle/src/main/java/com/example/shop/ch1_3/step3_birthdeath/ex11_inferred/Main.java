@@ -9,7 +9,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(CloseConfig.class);
+        var context = new AnnotationConfigApplicationContext(CloseConfig.class);
         System.out.println("close");
         context.close();
     }

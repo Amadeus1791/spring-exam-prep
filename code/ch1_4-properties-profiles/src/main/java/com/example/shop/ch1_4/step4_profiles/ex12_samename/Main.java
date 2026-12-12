@@ -9,18 +9,16 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context =
-                new AnnotationConfigApplicationContext(TestConfig.class, CardConfig.class);
+        var context = new AnnotationConfigApplicationContext(TestConfig.class, CardConfig.class);
         System.out.println("PaymentService beans: " + context.getBeanNamesForType(PaymentService.class).length);
         System.out.println("Test, Card:  " + context.getBean(PaymentService.class).kind());
         context.close();
 
-        AnnotationConfigApplicationContext swapped =
-                new AnnotationConfigApplicationContext(CardConfig.class, TestConfig.class);
+        var swapped = new AnnotationConfigApplicationContext(CardConfig.class, TestConfig.class);
         System.out.println("Card, Test:  " + swapped.getBean(PaymentService.class).kind());
         swapped.close();
 
-        AnnotationConfigApplicationContext strict = new AnnotationConfigApplicationContext();
+        var strict = new AnnotationConfigApplicationContext();
         strict.setAllowBeanDefinitionOverriding(false);
         strict.register(TestConfig.class, CardConfig.class);
         try {

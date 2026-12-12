@@ -9,7 +9,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step1_handin.ex03_threeways");
+        var context = new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step1_handin.ex03_threeways");
         System.out.println("Constructor:             " + context.getBean(ByConstructor.class).fee());
         System.out.println("Setter with @Autowired:  " + context.getBean(BySetter.class).fee());
         System.out.println("Field with @Autowired:   " + context.getBean(ByField.class).fee());

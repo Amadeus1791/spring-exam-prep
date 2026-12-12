@@ -11,7 +11,7 @@ import com.example.shop.ch1_1.domain.CartService;
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(ShopConfig.class);
+        var context = new AnnotationConfigApplicationContext(ShopConfig.class);
 
         CartService cartService = context.getBean(CartService.class);
         cartService.add("MacBook Air 13");

@@ -13,7 +13,7 @@ import com.example.shop.ch1_1.domain.ShippingFee;
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext();
+        var context = new AnnotationConfigApplicationContext();
         context.registerBean(ProductCatalog.class);
         context.registerBean("standardShipping", FlatShipping.class);
         context.refresh();

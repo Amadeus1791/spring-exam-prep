@@ -9,8 +9,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     public static void main(String[] args) {
-        AnnotationConfigApplicationContext context =
-                new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step2_constructor.ex05_new");
+        var context = new AnnotationConfigApplicationContext("com.example.shop.ch1_2.step2_constructor.ex05_new");
         System.out.println("Field, from the container:  " + context.getBean(FieldCheckout.class).total(20));
 
         FieldCheckout byHand = new FieldCheckout();
