@@ -6,7 +6,7 @@ Slides and code for the course.
 
 - `slides/`: the slides as PDF
 - `code/`: one Maven module per chapter
-- `exams/`: the mock exams, with a fillable answer sheet on the last page
+- `exams/`: the mock exams, with a fillable answer sheet on the last page, and their answer keys (`..._Key.pdf`)
 
 ## Running the code
 
