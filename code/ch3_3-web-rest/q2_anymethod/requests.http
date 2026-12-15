@@ -1,0 +1,7 @@
+GET http://localhost:8080/count
+
+###
+POST http://localhost:8080/count
+
+###
+DELETE http://localhost:8080/count

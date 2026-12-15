@@ -1,0 +1,10 @@
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{"name":"Pixel 9","brand":"Google"}
+
+###
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{"name":"Pixel 9","brand":"Google","price":899,"color":"black"}

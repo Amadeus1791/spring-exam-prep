@@ -1,0 +1,4 @@
+GET http://localhost:8080/page
+
+###
+GET http://localhost:8080/data

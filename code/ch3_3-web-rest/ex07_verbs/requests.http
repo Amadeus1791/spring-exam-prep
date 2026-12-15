@@ -1,0 +1,22 @@
+GET http://localhost:8080/products/1
+
+###
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{"name":"Pixel 9","brand":"Google","price":899}
+
+###
+PUT http://localhost:8080/products/1
+Content-Type: application/json
+
+{"name":"MacBook Air 13","brand":"Apple","price":1099}
+
+###
+DELETE http://localhost:8080/products/5
+
+###
+PATCH http://localhost:8080/products/1
+
+###
+GET http://localhost:8080/orders

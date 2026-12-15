@@ -1,0 +1,18 @@
+GET http://localhost:8080/greeting
+Accept: text/plain
+
+###
+GET http://localhost:8080/greeting
+Accept: application/json
+
+###
+POST http://localhost:8080/notes
+Content-Type: text/plain
+
+call back
+
+###
+POST http://localhost:8080/notes
+Content-Type: application/json
+
+{"note":"call back"}

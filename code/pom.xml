@@ -17,5 +17,7 @@
         <module>ch2_2-jdbc-template</module>
         <module>ch2_3-transactions</module>
         <module>ch3_1-spring-boot</module>
+        <module>ch3_2-spring-data-jpa</module>
+        <module>ch3_3-web-rest</module>
     </modules>
 </project>

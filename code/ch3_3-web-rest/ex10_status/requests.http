@@ -1,0 +1,13 @@
+GET http://localhost:8080/products/1
+
+###
+GET http://localhost:8080/products/99
+
+###
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{"name":"Pixel 9","brand":"Google","price":899}
+
+###
+DELETE http://localhost:8080/products/5

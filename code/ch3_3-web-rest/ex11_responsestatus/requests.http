@@ -1,0 +1,4 @@
+GET http://localhost:8080/products/99
+
+###
+POST http://localhost:8080/orders/3

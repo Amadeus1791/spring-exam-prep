@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example</groupId>
+    <artifactId>ch3_3-web-rest</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <description>Chapter 3.3 Web and REST: every example is its own small Boot application with the web starter. Open this pom in IntelliJ, run ShopApplication of an example, then send the requests of its requests.http. JDK 21.</description>
+    <modules>
+        <module>ex01_first</module>
+        <module>ex02_controller</module>
+        <module>ex03_lifecycle</module>
+        <module>ex02b_pageordata</module>
+        <module>q1_viewname</module>
+        <module>ex04_pathvariable</module>
+        <module>ex05_requestparam</module>
+        <module>ex06_requestbody</module>
+        <module>ex06b_missing</module>
+        <module>ex07_verbs</module>
+        <module>ex07b_mediatypes</module>
+        <module>ex08_pathname</module>
+        <module>ex08b_400log</module>
+        <module>q2_anymethod</module>
+        <module>q3_twopatterns</module>
+        <module>q3_samemapping</module>
+        <module>ex09_json</module>
+        <module>ex10_status</module>
+        <module>ex11_responsestatus</module>
+        <module>ex11b_handler</module>
+        <module>ex11c_advice</module>
+        <module>ex11d_closest</module>
+        <module>q4_statuswins</module>
+        <module>q5_closest</module>
+        <module>ex12_resttemplate</module>
+        <module>ex13_nobean</module>
+        <module>ex14_builder</module>
+        <module>ex15_methods</module>
+        <module>ex16_errors</module>
+    </modules>
+</project>

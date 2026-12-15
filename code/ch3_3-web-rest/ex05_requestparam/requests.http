@@ -1,0 +1,13 @@
+GET http://localhost:8080/products?brand=Apple
+
+###
+GET http://localhost:8080/products
+
+###
+GET http://localhost:8080/offers
+
+###
+GET http://localhost:8080/offers?maxPrice=500
+
+###
+GET http://localhost:8080/search

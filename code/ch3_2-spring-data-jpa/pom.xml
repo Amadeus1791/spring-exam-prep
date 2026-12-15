@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example</groupId>
+    <artifactId>ch3_2-spring-data-jpa</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <description>Chapter 3.2 Spring Data JPA: every example is its own small Boot application with the entity Product and five products. Open this pom in IntelliJ, run ShopApplication of an example. JDK 21.</description>
+    <modules>
+        <module>ex02_interface</module>
+        <module>ex03_entity</module>
+        <module>ex04_beans</module>
+        <module>ex05_datasql</module>
+        <module>ex06_otherpackage</module>
+        <module>ex07_enablerepositories</module>
+        <module>ex08_entityscan</module>
+        <module>ex09_crud</module>
+        <module>ex10_paging</module>
+        <module>ex11_derived</module>
+        <module>ex12_returntypes</module>
+        <module>ex13_wrongname</module>
+        <module>ex14_query</module>
+        <module>ex15_paramname</module>
+        <module>ex16_jpqltypo</module>
+        <module>ex17_nativetypo</module>
+        <module>ex18_proxy</module>
+        <module>ex18b_simplejpa</module>
+        <module>ex19_derivedsql</module>
+        <module>ex20_querysql</module>
+        <module>ex21_modifying</module>
+        <module>ex22_ddlauto</module>
+        <module>ex22b_sqlinit</module>
+        <module>ex23_pageable</module>
+        <module>ex24_repository</module>
+        <module>q1_crudfindall</module>
+        <module>q4_valid</module>
+        <module>q4_andorder</module>
+        <module>q4_isnull</module>
+    </modules>
+</project>
