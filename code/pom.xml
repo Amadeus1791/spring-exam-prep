@@ -16,5 +16,6 @@
         <module>ch2_1-proxies-aspects</module>
         <module>ch2_2-jdbc-template</module>
         <module>ch2_3-transactions</module>
+        <module>ch3_1-spring-boot</module>
     </modules>
 </project>

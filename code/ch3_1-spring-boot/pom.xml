@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example</groupId>
+    <artifactId>ch3_1-spring-boot</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <description>Chapter 3.1 Spring Boot: every example is its own small Boot application (own pom, own application.properties). Open this pom in IntelliJ, run ShopApplication of an example. JDK 21.</description>
+    <modules>
+        <module>ex01_onestarter</module>
+        <module>ex02_versions</module>
+        <module>ex03_versionproperty</module>
+        <module>ex04_bom</module>
+        <module>ex05_application</module>
+        <module>ex06_toppackage</module>
+        <module>ex07_conditions</module>
+        <module>ex08_property</module>
+        <module>ex09_ownbean</module>
+        <module>ex10_exclude</module>
+        <module>ex11_report</module>
+        <module>ex12_sources</module>
+        <module>ex13_yaml</module>
+        <module>ex14_configprops</module>
+        <module>ex15_enableproperties</module>
+        <module>ex16_plainspring</module>
+        <module>ex17_bootconfiguration</module>
+        <module>ex18_twodatasources</module>
+        <module>ex19_primary</module>
+        <module>ex20_noscan</module>
+        <module>ex21_override</module>
+        <module>ex22_proxy</module>
+        <module>ex23_autoconfig</module>
+        <module>ex24_nocondition</module>
+        <module>ex25_notlisted</module>
+        <module>q5_missing</module>
+    </modules>
+</project>
