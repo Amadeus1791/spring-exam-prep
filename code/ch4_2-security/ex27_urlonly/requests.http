@@ -1,0 +1,6 @@
+GET http://localhost:8080/bookings/ann
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/bookings/ben
+Authorization: Basic ann pw

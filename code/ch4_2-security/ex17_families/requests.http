@@ -1,0 +1,14 @@
+GET http://localhost:8080/pre
+Authorization: Basic ben pw
+
+###
+GET http://localhost:8080/secured-full
+Authorization: Basic ben pw
+
+###
+GET http://localhost:8080/secured-short
+Authorization: Basic ben pw
+
+###
+GET http://localhost:8080/roles-allowed
+Authorization: Basic ben pw

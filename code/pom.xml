@@ -19,5 +19,8 @@
         <module>ch3_1-spring-boot</module>
         <module>ch3_2-spring-data-jpa</module>
         <module>ch3_3-web-rest</module>
+        <module>ch4_1-testing</module>
+        <module>ch4_2-security</module>
+        <module>ch4_3-actuator</module>
     </modules>
 </project>

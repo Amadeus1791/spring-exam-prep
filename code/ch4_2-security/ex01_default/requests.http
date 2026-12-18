@@ -1,0 +1,10 @@
+GET http://localhost:8080/products
+
+###
+# PASSWORD_FROM_LOG: the generated password from the console
+GET http://localhost:8080/products
+Authorization: Basic user PASSWORD_FROM_LOG
+
+###
+GET http://localhost:8080/products
+Authorization: Basic user wrong

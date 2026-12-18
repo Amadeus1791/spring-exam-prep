@@ -1,0 +1,16 @@
+GET http://localhost:8080/products
+
+###
+GET http://localhost:8080/orders
+
+###
+GET http://localhost:8080/orders
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/admin/report
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/admin/report
+Authorization: Basic ben pw

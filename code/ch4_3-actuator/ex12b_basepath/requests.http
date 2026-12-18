@@ -1,0 +1,6 @@
+GET http://localhost:8080/manage/env
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/manage/env
+Authorization: Basic olga pw

@@ -1,0 +1,10 @@
+GET http://localhost:8080/actuator/metrics/shop.checkout
+
+###
+GET http://localhost:8080/products
+
+###
+GET http://localhost:8080/products
+
+###
+GET http://localhost:8080/actuator/metrics/http.server.requests?tag=uri:/products

@@ -1,0 +1,2 @@
+GET http://localhost:8080/report
+Authorization: Basic ann pw

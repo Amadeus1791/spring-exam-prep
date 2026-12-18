@@ -1,0 +1,16 @@
+GET http://localhost:8080/actuator/stock
+
+###
+GET http://localhost:8080/actuator/stock/tv
+
+###
+GET http://localhost:8080/actuator/stock/phone
+
+###
+POST http://localhost:8080/actuator/stock/tv
+Content-Type: application/json
+
+{"count":7}
+
+###
+GET http://localhost:8080/actuator/stock/tv

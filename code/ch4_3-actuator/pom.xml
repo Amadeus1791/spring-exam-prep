@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example</groupId>
+    <artifactId>ch4_3-actuator</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <description>Chapter 4.3 Actuator: every example is its own small Boot application with the web and the actuator starter (step 4: plus security). Open this pom in IntelliJ, run ShopApplication of an example, then send the requests of its requests.http. JDK 21.</description>
+    <modules>
+        <module>ex01_starter</module>
+        <module>ex02_include</module>
+        <module>ex03_shutdown</module>
+        <module>ex04_exclude</module>
+        <module>ex05_info</module>
+        <module>ex05b_endpoint</module>
+        <module>ex05c_env</module>
+        <module>ex06_components</module>
+        <module>ex07_indicator</module>
+        <module>ex08_status</module>
+        <module>ex08b_group</module>
+        <module>ex09_counter</module>
+        <module>ex10_gauge</module>
+        <module>ex10b_timer</module>
+        <module>ex10c_timed</module>
+        <module>ex11_defaultchain</module>
+        <module>ex12_endpointrequest</module>
+        <module>ex11b_ownchain</module>
+        <module>ex12b_basepath</module>
+        <module>ex12c_details</module>
+        <module>ex12d_byclass</module>
+        <module>q1_exposure</module>
+        <module>q2_health</module>
+        <module>q3_tags</module>
+        <module>q4_security</module>
+    </modules>
+</project>

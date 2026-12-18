@@ -1,0 +1,10 @@
+GET http://localhost:8080/cancel/7
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/cancel-all
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/count
+Authorization: Basic ann pw

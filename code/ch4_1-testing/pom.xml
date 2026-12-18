@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example</groupId>
+    <artifactId>ch4_1-testing</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <description>Chapter 4.1 Testing: every example is its own small project with its tests in src/test/java. Steps 1 and 2 test plain Spring, steps 3 and 4 Boot applications. Open this pom in IntelliJ, run the tests of an example. JDK 21.</description>
+    <modules>
+        <module>ex01_unit</module>
+        <module>ex02_noinjection</module>
+        <module>ex03_springtest</module>
+        <module>ex04_cache</module>
+        <module>ex05_dirties</module>
+        <module>ex06_profiles</module>
+        <module>ex06b_testproperties</module>
+        <module>q1_nestedconfig</module>
+        <module>q2_dirtiesmethod</module>
+        <module>ex07_sql</module>
+        <module>ex08_rollback</module>
+        <module>ex09_commit</module>
+        <module>ex08b_aroundtx</module>
+        <module>q3_sqlreplace</module>
+        <module>q4_requiresnew</module>
+        <module>ex10_springboottest</module>
+        <module>ex10a_bootconfig</module>
+        <module>ex11_whereitlooks</module>
+        <module>ex12_webenvironment</module>
+        <module>ex13_mockmvc</module>
+        <module>ex14_randomport</module>
+        <module>ex13b_servererror</module>
+        <module>ex14b_serverrollback</module>
+        <module>q5_testresttemplate</module>
+        <module>ex15_webmvctest</module>
+        <module>ex16_nomockbean</module>
+        <module>ex17_mockfield</module>
+        <module>ex16b_mockito</module>
+        <module>ex17b_cachekey</module>
+        <module>ex18_datajpatest</module>
+        <module>q6_webmvcbeans</module>
+        <module>q7_unstubbed</module>
+    </modules>
+</project>

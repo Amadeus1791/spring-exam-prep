@@ -1,0 +1,10 @@
+GET http://localhost:8080/actuator/health
+
+###
+GET http://localhost:8080/actuator/health/stock
+
+###
+GET http://localhost:8080/actuator/health/warehouseCheck
+
+###
+GET http://localhost:8080/actuator/health/stockHealthIndicator

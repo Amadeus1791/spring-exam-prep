@@ -1,0 +1,8 @@
+POST http://localhost:8080/hooks/pay
+
+###
+POST http://localhost:8080/callbacks/pay
+
+###
+POST http://localhost:8080/callbacks/pay
+Authorization: Basic ann pw

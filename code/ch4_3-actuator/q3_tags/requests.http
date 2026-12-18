@@ -1,0 +1,7 @@
+GET http://localhost:8080/actuator/metrics/shop.returns
+
+###
+GET http://localhost:8080/actuator/metrics/shop.returns?tag=reason:broken
+
+###
+GET http://localhost:8080/actuator/metrics/shop.returns.broken

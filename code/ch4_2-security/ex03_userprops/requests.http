@@ -1,0 +1,9 @@
+GET http://localhost:8080/orders
+
+###
+GET http://localhost:8080/orders
+Authorization: Basic admin secret
+
+###
+GET http://localhost:8080/orders
+Authorization: Basic user secret

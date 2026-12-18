@@ -1,0 +1,5 @@
+GET http://localhost:8080/whoami
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/whoami

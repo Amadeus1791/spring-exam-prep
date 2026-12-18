@@ -1,0 +1,10 @@
+GET http://localhost:8080/raise
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/lower
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/reset
+Authorization: Basic ann pw

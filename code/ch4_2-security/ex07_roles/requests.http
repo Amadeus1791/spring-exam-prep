@@ -1,0 +1,18 @@
+GET http://localhost:8080/by-role
+Authorization: Basic ben pw
+
+###
+GET http://localhost:8080/by-role
+Authorization: Basic cid pw
+
+###
+GET http://localhost:8080/by-authority
+Authorization: Basic ben pw
+
+###
+GET http://localhost:8080/by-authority
+Authorization: Basic cid pw
+
+###
+GET http://localhost:8080/by-full
+Authorization: Basic ben pw

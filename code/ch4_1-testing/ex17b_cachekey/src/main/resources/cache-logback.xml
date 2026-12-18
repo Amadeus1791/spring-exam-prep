@@ -1,0 +1,14 @@
+<!-- Prints only the statistics of the context cache: one line each time a test asks the cache for its context. -->
+<configuration>
+    <appender name="OUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%replace(%msg){'DefaultContextCache@[0-9a-f]+ ', ''}%n</pattern>
+        </encoder>
+    </appender>
+    <logger name="org.springframework.test.context.cache" level="DEBUG" additivity="false">
+        <appender-ref ref="OUT"/>
+    </logger>
+    <logger name="org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate" level="INFO"/>
+    <logger name="org.springframework.test.context.cache.DefaultContextCache" level="INFO"/>
+    <root level="OFF"/>
+</configuration>

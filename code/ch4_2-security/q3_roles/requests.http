@@ -1,0 +1,13 @@
+GET http://localhost:8080/orders/export
+
+###
+GET http://localhost:8080/orders/export
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/orders/export
+Authorization: Basic ben pw
+
+###
+GET http://localhost:8080/orders/export
+Authorization: Basic cid pw

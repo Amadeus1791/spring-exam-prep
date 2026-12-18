@@ -1,0 +1,22 @@
+GET http://localhost:8080/actuator/health
+
+###
+GET http://localhost:8080/actuator/info
+
+###
+GET http://localhost:8080/actuator/env
+
+###
+GET http://localhost:8080/actuator/env
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/actuator/env
+Authorization: Basic olga pw
+
+###
+GET http://localhost:8080/products
+
+###
+GET http://localhost:8080/products
+Authorization: Basic ann pw

@@ -1,0 +1,10 @@
+GET http://localhost:8080/orders
+Authorization: Basic ann pw
+
+###
+GET http://localhost:8080/orders
+Authorization: Basic ben pw
+
+###
+GET http://localhost:8080/orders
+Authorization: Basic cid pw

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example</groupId>
+    <artifactId>ch4_2-security</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <description>Chapter 4.2 Security: every example is its own small Boot application with the web and the security starter. Open this pom in IntelliJ, run ShopApplication of an example, then send the requests of its requests.http. JDK 21. A folder with the file boot25-only is the exam's syntax (WebSecurityConfigurerAdapter): Boot 2.5.15, JDK 17.</description>
+    <modules>
+        <module>ex01_default</module>
+        <module>ex02_users</module>
+        <module>ex03_userprops</module>
+        <module>ex04_encoders</module>
+        <module>ex05_rules</module>
+        <module>ex06_order</module>
+        <module>ex07_roles</module>
+        <module>ex08_formlogin</module>
+        <module>ex09_chain</module>
+        <module>ex10_twochains</module>
+        <module>ex10b_twochains_today</module>
+        <module>ex11_twochains_fixed</module>
+        <module>ex12_ignoring</module>
+        <module>ex13_whoami</module>
+        <module>ex14_preauthorize</module>
+        <module>ex15_noswitch</module>
+        <module>ex16_postauthorize</module>
+        <module>ex17_families</module>
+        <module>ex18_today</module>
+        <module>q2_order</module>
+        <module>q3_roles</module>
+        <module>q5_switches</module>
+        <module>ex19_bcrypt</module>
+        <module>ex20_csrf</module>
+        <module>ex21_csrf_error</module>
+        <module>ex22_csrf_off</module>
+        <module>ex23_methods</module>
+        <module>ex24_anyfirst</module>
+        <module>ex25_roleprefix</module>
+        <module>ex26_trace</module>
+        <module>ex27_urlonly</module>
+        <module>ex28_owner</module>
+        <module>ex29_selfcall</module>
+        <module>q7_selfcall</module>
+    </modules>
+</project>

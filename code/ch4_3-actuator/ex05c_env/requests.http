@@ -1,0 +1,7 @@
+GET http://localhost:8080/actuator/env/shop.name
+
+###
+GET http://localhost:8080/actuator/env/shop.password
+
+###
+GET http://localhost:8080/actuator/env/shop.api-key
